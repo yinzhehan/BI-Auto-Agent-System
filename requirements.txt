@@ -1,0 +1,3 @@
+sqlite3
+# openai (用于实际接入大模型时)
+# langchain
